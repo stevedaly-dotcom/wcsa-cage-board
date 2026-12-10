@@ -2,7 +2,7 @@ name: Build cage schedule board
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "8,18,28,38,48,58 * * * *"
   workflow_dispatch: {}
 
 permissions:
